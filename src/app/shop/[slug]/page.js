@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import styles from "../Shop.module.css";
+import { styles } from "../shopStyles";
 import { products, formatPrice } from "../products";
 import DemoAddToBag from "../DemoAddToBag";
 

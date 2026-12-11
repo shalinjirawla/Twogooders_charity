@@ -1,5 +1,5 @@
 import Link from "next/link";
-import styles from "../Shop.module.css";
+import { styles } from "../shopStyles";
 import DemoBag from "../DemoBag";
 
 export const metadata = { title: "Your demo bag" };

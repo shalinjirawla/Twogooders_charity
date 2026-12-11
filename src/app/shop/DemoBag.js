@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import styles from "./Shop.module.css";
+import { styles } from "./shopStyles";
 import { products, formatPrice } from "./products";
 
 const STORAGE_KEY = "two-gooders-demo-bag";

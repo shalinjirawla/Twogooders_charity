@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import styles from "./Shop.module.css";
+import { styles } from "./shopStyles";
 import { products, formatPrice } from "./products";
 
 export const metadata = {

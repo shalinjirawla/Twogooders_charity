@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import styles from "./Shop.module.css";
+import { styles } from "./shopStyles";
 
 function readBag() {
   try {

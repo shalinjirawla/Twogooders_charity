@@ -8,7 +8,6 @@ import homeWordmark from "../home-preview/assets/home-wordmark.webp";
 
 const links = [
   { href: "/shop", label: "Shop" },
-  { href: "/about#mission", label: "Our community" },
   { href: "/fundraising-program", label: "Partner with us" },
   { href: "/about", label: "About us" },
 ];
