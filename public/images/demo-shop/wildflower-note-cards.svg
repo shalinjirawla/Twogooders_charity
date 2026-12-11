@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" fill="none">
+  <defs><filter id="shadow" x="185" y="251" width="539" height="487" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="20"/></filter></defs>
+  <path fill="#E9ECE7" d="M0 0h900v900H0z"/><circle cx="722" cy="204" r="117" fill="#D8E1DA"/><path d="M115 696c53-36 95-49 144-42" stroke="#B9CABD" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="451" cy="666" fill="#44584D" fill-opacity=".18" rx="213" ry="31" filter="url(#shadow)"/>
+  <rect x="279" y="335" width="356" height="278" rx="16" transform="rotate(-8 279 335)" fill="#D7C8AF"/>
+  <rect x="279" y="311" width="356" height="278" rx="16" transform="rotate(-8 279 311)" fill="#FAF6ED"/>
+  <rect x="307" y="347" width="356" height="278" rx="16" transform="rotate(6 307 347)" fill="#FFFDF7" stroke="#E7DFD0" stroke-width="3"/>
+  <path d="M337 575c30-58 54-100 84-139m-59 80 34 11m-13-46-32-12m91-37 33 8m-9-32-30-20m-6 98 29 18m-10-45 25-17" stroke="#738870" stroke-width="4" stroke-linecap="round"/>
+  <path d="M419 436c-2-22 7-37 25-41 5 18-2 31-21 43m10-16c18-18 36-19 50-5-13 18-29 21-47 12m-58 62c-2-21 7-36 24-40 5 18-2 31-20 43m67-41c-2-21 7-35 24-39 5 17-2 30-20 42m-29 61c17-18 34-20 49-6-13 18-29 21-47 12" fill="#9BAE89" stroke="#738870" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="434" cy="422" r="8" fill="#E2A46D"/><circle cx="486" cy="401" r="8" fill="#D78370"/><circle cx="400" cy="488" r="7" fill="#D78370"/><circle cx="475" cy="456" r="7" fill="#E2A46D"/><circle cx="432" cy="529" r="7" fill="#D99C68"/>
+  <text x="520" y="569" fill="#697466" font-family="Georgia,serif" font-size="18" text-anchor="middle" letter-spacing="2">A NOTE FOR YOU</text>
+</svg>

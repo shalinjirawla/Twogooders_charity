@@ -83,18 +83,39 @@
 }
 
 .pv-cartLink {
-  display: grid;
+  position: relative;
+  display: inline-flex;
   flex: 0 0 auto;
-  place-items: center;
-  width: 34px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 42px;
   height: 40px;
   color: #365d3c;
   text-decoration: none;
 }
 
 .pv-cartLink svg {
-  width: 19px;
-  height: 22px;
+  width: 18px;
+  height: 20px;
+}
+
+.pv-cartLabel {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.pv-cartCount {
+  display: grid;
+  place-items: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 99px;
+  background: #b99054;
+  color: white;
+  font-size: 0.68rem;
+  font-weight: 800;
 }
 
 .pv-shopButton {

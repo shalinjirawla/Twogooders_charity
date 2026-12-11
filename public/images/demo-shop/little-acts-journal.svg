@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" fill="none">
+  <defs><filter id="shadow" x="194" y="234" width="530" height="531" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="20"/></filter><linearGradient id="cover" x1="274" y1="304" x2="622" y2="658" gradientUnits="userSpaceOnUse"><stop stop-color="#C77758"/><stop offset="1" stop-color="#A9573E"/></linearGradient></defs>
+  <path fill="#F4EAE0" d="M0 0h900v900H0z"/><circle cx="736" cy="180" r="125" fill="#EEDCCB"/><path d="M116 684c88-85 133-91 186-56" stroke="#DDC9B6" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="455" cy="687" fill="#735749" fill-opacity=".2" rx="201" ry="26" filter="url(#shadow)"/>
+  <path d="m286 295 265-26c25-2 46 17 48 42l28 323c2 24-16 45-41 48l-265 26c-24 2-46-16-48-41l-28-323c-2-24 17-46 41-49Z" fill="#8D4E3D"/>
+  <path d="m268 275 265-26c25-2 46 17 48 42l28 323c2 24-16 45-41 48l-265 26c-24 2-46-16-48-41l-28-323c-2-24 17-46 41-49Z" fill="url(#cover)"/>
+  <path d="m532 250 5 52 45-5" fill="#DB9679"/>
+  <path d="M314 361c68-7 136-14 204-20m-197 69c71-7 142-14 213-21m-206 69c71-7 142-14 213-21m-206 69c52-5 103-10 155-15" stroke="#E6B59F" stroke-opacity=".65" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="423" cy="509" r="61" stroke="#F2D7AA" stroke-width="3"/><path d="M422 461c-17-23-36-26-53-9 17 19 34 22 53 15m4-5c19-24 39-27 56-10-17 19-36 23-55 15m-2 0v48m0-22c-11-15-24-17-36-6 11 12 23 15 35 10m4-4c13-16 26-18 39-7-12 13-25 16-39 11" stroke="#F2D7AA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="427" y="609" fill="#FFF2DF" font-family="Georgia,serif" font-size="19" text-anchor="middle" letter-spacing="3">LITTLE ACTS</text><text x="427" y="634" fill="#F3D4BF" font-family="Arial,sans-serif" font-size="10" text-anchor="middle" letter-spacing="2">GOOD THINGS GROW HERE</text>
+  <path d="M276 282v370" stroke="#E8AE96" stroke-opacity=".55" stroke-width="5"/>
+</svg>

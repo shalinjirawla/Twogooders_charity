@@ -65,7 +65,7 @@ export default function HomePage() {
             causes, so your shopping does good in local and global communities.
           </p>
           <div className={"hp-heroActions"}>
-            <Link href="https://twogooders.com/shop" className={"hp-btnPrimary"} data-magnetic>Shop the gift shop</Link>
+            <Link href="/shop" className={"hp-btnPrimary"} data-magnetic>Shop the gift shop</Link>
             <Link href="/about#mission" className={"hp-btnOutline"} data-magnetic>Our mission</Link>
           </div>
         </div>
@@ -175,7 +175,7 @@ export default function HomePage() {
                 or more of the profit from YOUR purchase goes to YOUR charities.
               </span>
             </h2>
-            <Link href="https://twogooders.com/fundraising-program" className={"hp-btnLight"} data-magnetic>
+          <Link href="/fundraising-program" className={"hp-btnLight"} data-magnetic>
               Explore the Fundraising Program
             </Link>
           </div>
@@ -214,9 +214,9 @@ export default function HomePage() {
       <AnimatedSection className={"hp-closing"} aria-labelledby="join-heading">
         <h2 id="join-heading" className={"hp-closingTitle"}>Join us in doing some good</h2>
         <div className={"hp-closingActions"}>
-          <Link href="https://twogooders.com/shop" className={"hp-btnPrimary"} data-magnetic>Shop for Gifts</Link>
-          <Link href="https://twogooders.com/suppliers-and-artisans" className={"hp-btnOutline"} data-magnetic>Become a Supplier</Link>
-          <Link href="https://twogooders.com/fundraising-program" className={"hp-btnOutline"} data-magnetic>Fundraising Program</Link>
+          <Link href="/shop" className={"hp-btnPrimary"} data-magnetic>Shop for Gifts</Link>
+          <Link href="/fundraising-program" className={"hp-btnOutline"} data-magnetic>Become a Supplier</Link>
+          <Link href="/fundraising-program" className={"hp-btnOutline"} data-magnetic>Fundraising Program</Link>
         </div>
       </AnimatedSection>
     </div>

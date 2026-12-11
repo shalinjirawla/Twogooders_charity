@@ -1,14 +1,14 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import homeWordmark from "../home-preview/assets/home-wordmark.webp";
 
 const links = [
-  { href: "https://twogooders.com/shop", label: "Shop" },
-  { href: "https://twogooders.com/charities", label: "Our community" },
+  { href: "/shop", label: "Shop" },
+  { href: "/about#mission", label: "Our community" },
   { href: "/fundraising-program", label: "Partner with us" },
   { href: "/about", label: "About us" },
 ];
@@ -17,6 +17,26 @@ const links = [
 export default function PreviewHeader() {
   const pathname = usePathname().replace(/\/$/, "") || "/";
   const [open, setOpen] = useState(false);
+  const [bagCount, setBagCount] = useState(0);
+
+  useEffect(() => {
+    const readBagCount = () => {
+      try {
+        const bag = JSON.parse(window.localStorage.getItem("two-gooders-demo-bag") || "[]");
+        setBagCount(bag.reduce((count, item) => count + item.quantity, 0));
+      } catch {
+        setBagCount(0);
+      }
+    };
+
+    readBagCount();
+    window.addEventListener("storage", readBagCount);
+    window.addEventListener("demo-cart-updated", readBagCount);
+    return () => {
+      window.removeEventListener("storage", readBagCount);
+      window.removeEventListener("demo-cart-updated", readBagCount);
+    };
+  }, []);
 
   return (
     <header className="pv-header">
@@ -45,7 +65,9 @@ export default function PreviewHeader() {
 
         <nav id="pv-nav" className={`pv-nav${open ? " pv-navOpen" : ""}`} aria-label="Main">
           {links.map(({ href, label }) => {
-            const active = !href.startsWith("http") && pathname === href;
+            const active = href === "/shop"
+              ? pathname.startsWith("/shop")
+              : !href.startsWith("http") && pathname === href;
             return (
               <Link
                 key={href}
@@ -61,21 +83,21 @@ export default function PreviewHeader() {
             );
           })}
         </nav>
-        <a
+        <Link
           className="pv-cartLink"
-          href="https://twogooders.com/shop"
-          target="_blank"
-          rel="noreferrer"
-          aria-label="Open the Two Gooders shop"
+          href="/shop/bag"
+          aria-label="Open your demo bag"
         >
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
             <path d="M5 8h14l1 13H4L5 8Z" />
             <path d="M9 8a3 3 0 0 1 6 0" />
           </svg>
-        </a>
-        <a className="pv-shopButton" href="https://twogooders.com/shop" target="_blank" rel="noreferrer">
+          <span className="pv-cartLabel">Bag</span>
+          {bagCount > 0 ? <span className="pv-cartCount" aria-label={`${bagCount} items`}>{bagCount}</span> : null}
+        </Link>
+        <Link className="pv-shopButton" href="/shop">
           Shop
-        </a>
+        </Link>
       </div>
     </header>
   );

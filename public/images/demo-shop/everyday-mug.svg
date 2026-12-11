@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" fill="none">
+  <defs>
+    <linearGradient id="mug" x1="280" y1="340" x2="600" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFDF8"/><stop offset="1" stop-color="#D9DDCF"/></linearGradient>
+    <filter id="shadow" x="170" y="260" width="580" height="440" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <path fill="#E9EFE7" d="M0 0h900v900H0z"/><circle cx="745" cy="168" r="118" fill="#DDE8DA"/><circle cx="176" cy="716" r="96" fill="#DDE8DA"/>
+  <ellipse cx="454" cy="675" fill="#879987" fill-opacity=".2" rx="243" ry="32" filter="url(#shadow)"/>
+  <path d="M612 377h40a79 79 0 0 1 0 158h-42" stroke="#B5BEAD" stroke-width="39"/>
+  <path d="M244 355c0-23 19-42 42-42h291c23 0 42 19 42 42v210c0 101-82 183-183 183h-9c-101 0-183-82-183-183V355Z" fill="url(#mug)"/>
+  <ellipse cx="431" cy="356" fill="#C5CBBB" rx="184" ry="34"/><ellipse cx="431" cy="354" fill="#F9F8F1" rx="162" ry="22"/>
+  <path d="M405 471c-24 30-35 52-35 69a39 39 0 0 0 78 0c0-17-13-39-43-69Z" fill="#80947C"/>
+  <path d="M432 526c21-31 49-44 79-39-7 29-28 48-62 54" stroke="#F5F4EA" stroke-width="7" stroke-linecap="round"/>
+  <path d="M435 541c-16-24-39-35-68-31 6 25 26 39 60 45" stroke="#F5F4EA" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="246" cy="218" r="7" fill="#B9C8B4"/><circle cx="693" cy="630" r="9" fill="#B9C8B4"/>
+</svg>

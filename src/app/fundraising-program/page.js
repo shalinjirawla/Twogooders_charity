@@ -181,7 +181,7 @@ export default function FundraisingPage() {
         </p>
         <div className={"pm-closingActions"}>
           <Link href={SCHEDULE_CALL_URL} className={"pm-btnPrimary"} data-magnetic>Schedule a Call</Link>
-          <Link href="https://twogooders.com/charities" className={"pm-btnOutline"} data-magnetic>See Our Charities</Link>
+          <Link href="/about#mission" className={"pm-btnOutline"} data-magnetic>See Our Charities</Link>
         </div>
       </AnimatedSection>
     </div>
