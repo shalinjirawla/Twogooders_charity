@@ -261,44 +261,6 @@ export default function About() {
             </AnimatedSection>
 
             <AnimatedSection delay={0.3} className={"ab-foundingGrid"}>
-              {/* Edward Hurley Card */}
-              <article className={"ab-teamCard"} data-spotlight>
-                <Image
-                  src="/images/about/Edward%20Hurley.webp"
-                  width={464}
-                  height={558}
-                  sizes="(max-width: 900px) 280px, 280px"
-                  alt="Edward Hurley - Chief Operating Officer at Two Gooders"
-                  className={"ab-profileImage"}
-                />
-                <h2 className={"ab-profileName"}>Edward Hurley</h2>
-                <p className={"ab-profileRole"}>Chief Operating Officer</p>
-
-
-                {/* <h5 className={"ab-whereHeading"}>
-                  WHERE DOES EDWARD WANT TO DO THE MOST GOOD?
-                </h5>
-                <p className={"ab-whereText"}>
-                  He is passionate about nonprofit sustainability, sustainable agriculture, and demonstrating that doing good work and doing good in the world go hand in hand.
-                </p> */}
-                <BioToggle name="Edward" preview>
-                    <p className={"ab-profileText"}>
-                      As Chief Operating Officer at Two Gooders, Edward brings more than 13 years of experience in finance, operations, and relationship management, along with a practical belief that a great mission needs a strong foundation behind it. His career has spanned financial services, international operations, nonprofit sustainability, and enterprise account management, giving him experience across a wide range of organizations and operating environments.
-                    </p>
-                    <p className={"ab-profileText"}>
-                      Throughout his career, Edward has managed complex financial operations, streamlined processes, strengthened business relationships, and focused on finding better ways for organizations to operate. He also owned a small family business with his father, adding firsthand entrepreneurial experience and an understanding of the many responsibilities involved in building and running a business.
-                    </p>
-                    <p className={"ab-profileText"}>
-                      Edward’s experience managing finances for a nonprofit dedicated to sustainable agriculture reinforced his belief that a meaningful mission and strong operations must work hand in hand. That perspective is an important part of what he brings to Two Gooders and its commitment to combining commerce with giving.
-                    </p>
-                    <p className={"ab-profileText"}>
-                      As COO, Edward is focused on building the financial and operational foundation that will allow Two Gooders to grow while staying true to its promise of giving back. His work includes creating transparency around charitable contributions, strengthening supplier relationships, and developing systems and processes that support the team and the company’s continued growth. His goal is to help ensure that as Two Gooders expands, its charitable mission remains at the center of how the business operates.
-                    </p>
-                    <p className={"ab-profileText"}>
-                      A Southern California native, Edward enjoys spending time on the golf course and, true to his millennial roots, the occasional video game. He believes the way we choose to spend our time and resources says a great deal about what we value. For Edward, Two Gooders is an opportunity to help build something that demonstrates that doing good work and doing good in the world don’t have to be separate things—and that’s something worth building.
-                    </p>
-                </BioToggle>
-              </article>
 
               {/* Shalin Jirawala Card */}
               <article className={"ab-teamCard"} data-spotlight>
@@ -381,35 +343,6 @@ export default function About() {
                 </BioToggle>
               </article>
 
-              {/* Ally Quick Card */}
-              <article className={"ab-teamCard"} data-spotlight>
-                <Image
-                  src="/images/about/Ally%20Quick.webp"
-                  width={414}
-                  height={498}
-                  sizes="(max-width: 900px) 280px, 280px"
-                  alt="Ally Quick - Chief Human Resources Officer at Two Gooders"
-                  className={"ab-profileImage"}
-                />
-                <h2 className={"ab-profileName"}>Ally Quick</h2>
-                <p className={"ab-profileRole"}>Chief Human Resources Officer</p>
-
-
-                {/* <h5 className={"ab-whereHeading"}>
-                  WHERE DOES ALLY WANT TO DO THE MOST GOOD?
-                </h5>
-                <p className={"ab-whereText"}>
-                  She is passionate about supporting newly arrived children, animal welfare, and ocean conservation.
-                </p> */}
-                <BioToggle name="Ally" preview>
-                    <p className={"ab-profileText"}>
-                      Ally Quick is the passionate Chief Human Resources Officer at Two Gooders, known for turning chaos into clarity and creating a structure that allows people and organizations to thrive. Born and raised in Germany, Ally brings a global perspective and a personal understanding of what it means to adjust to life in a new country, an experience that shaped her commitment to organizations like ourBRIDGE for KIDS, which helps newly arrived children find belonging.
-                    </p>
-                    <p className={"ab-profileText"}>
-                      Her compassion also extends to animal welfare and ocean conservation, and as a Master Scuba Diver, she has witnessed firsthand both the beauty and fragility of marine life. With a B.S. in Psychology and an HRCI HR Management Certification, Ally combines natural empathy with the expertise to build people-first systems, overseeing recruiting, onboarding, payroll and benefits, compliance, and employee relations at Two Gooders. At the heart of everything she does is a belief that people do their best when they feel valued, connected, and cared for—making Two Gooders and its mission of giving back a natural fit.
-                    </p>
-                </BioToggle>
-              </article>
 
               {/* Bryan Pruden Card */}
               <article className={"ab-teamCard"} data-spotlight>
@@ -723,6 +656,100 @@ export default function About() {
                     <p className={"ab-profileText"}>
                       Outside of work, Keohen&apos;s interests are just as colorful as his career. A licensed helicopter pilot and Le Cordon Bleu culinary graduate, he loves cooking, entertaining, and bringing people together. Whether organizing a parade, planning an event, or embracing a new adventure, Keohen finds joy in creating experiences that make others smile. What drew him to Two Gooders was the opportunity to combine his creativity and love of community with a mission centered on kindness and generosity. He believes life is richer when we look out for one another and that even the simplest gesture can create a ripple effect of goodness. For Keohen, turning gift-giving into a force for good means spreading joy, strengthening communities, and making someone&apos;s day a little brighter—and having a little fun along the way!
                     </p>
+                </BioToggle>
+              </article>
+
+              {/* Current marketing team */}
+              <article className={"ab-teamCard"} data-spotlight>
+                <Image
+                  src="/images/about/Paige.png"
+                  width={252}
+                  height={411}
+                  sizes="(max-width: 900px) 280px, 280px"
+                  alt="Paige Comer - Marketing Manager at Two Gooders"
+                  className={"ab-profileImage"}
+                />
+                <h2 className={"ab-profileName"}>Paige Comer</h2>
+                <p className={"ab-profileRole"}>Marketing Manager</p>
+
+                <BioToggle name="Paige" preview>
+                  <p className={"ab-profileText"}>
+                    Paige Comer is the Marketing Manager at Two Gooders, where
+                    she combines her creativity, enthusiasm, and passion for
+                    connecting people to bring the company&apos;s mission to life.
+                    A graduate of the Fashion Institute of Design &amp;
+                    Merchandising (FIDM), Paige brings her background in
+                    marketing, fashion, and content creation to developing
+                    engaging campaigns and sharing meaningful stories that
+                    inspire others to give back.
+                  </p>
+                  <p className={"ab-profileText"}>
+                    Giving back has been close to Paige&apos;s heart since childhood.
+                    Through her involvement with the National Charity League
+                    (NCL), she discovered the joy of helping others and learned
+                    how even the smallest acts of kindness can create a lasting
+                    ripple effect. Those experiences made the Two Gooders
+                    mission a natural fit for her.
+                  </p>
+                  <p className={"ab-profileText"}>
+                    Outside of work, Paige loves traveling, discovering new
+                    restaurants, and spending time with family and friends.
+                    Whether enjoying a peaceful walk around the Back Bay,
+                    meeting new people, or putting together the perfect outfit,
+                    she finds joy in life&apos;s little moments. Her love of fashion
+                    also means she&apos;s known to overpack for a trip! For Paige,
+                    gift-giving has always been one of her favorite ways to show
+                    love and appreciation. What makes Two Gooders especially
+                    meaningful to her is knowing that one thoughtful gift can
+                    brighten someone&apos;s day while extending kindness and
+                    generosity to others in need.
+                  </p>
+                </BioToggle>
+              </article>
+
+              <article className={"ab-teamCard"} data-spotlight>
+                <Image
+                  src="/images/about/Kaylin%20Waizinger.webp"
+                  width={1096}
+                  height={1435}
+                  sizes="(max-width: 900px) 280px, 280px"
+                  alt="Kaylin Waizinger - Social Media Manager at Two Gooders"
+                  className={"ab-profileImage"}
+                />
+                <h2 className={"ab-profileName"}>Kaylin Waizinger</h2>
+                <p className={"ab-profileRole"}>Social Media Manager</p>
+
+                <BioToggle name="Kaylin" preview>
+                  <p className={"ab-profileText"}>
+                    For Kaylin, creativity has always been about more than
+                    making something beautiful; it is about making someone feel
+                    seen, moved, and connected. As Social Media Manager at Two
+                    Gooders, she brings together her love of storytelling,
+                    thoughtful design, and human connection to share the heart
+                    behind the brand. A former Managing Editor of LOCALE
+                    Magazine, Kaylin brings an editorial eye to social media and
+                    believes the stories that stay with us are the ones that
+                    touch something personal—stories that can stir emotion,
+                    inspire action, and remind us how much we have in common.
+                  </p>
+                  <p className={"ab-profileText"}>
+                    Kaylin joined Two Gooders because she wanted her creativity
+                    to serve something larger than a sale. She is moved by the
+                    chance to share stories of generosity, lift up meaningful
+                    causes, and show how small everyday choices can quietly
+                    change a life. Outside of work, she enjoys Southern
+                    California life with her beloved corgi, Henry, and is a
+                    devoted Philadelphia Eagles fan who happily spends Sundays
+                    cheering—sometimes at full volume: &quot;Go Birds!&quot; At the
+                    heart of Kaylin&apos;s work is a belief that kindness belongs in
+                    the way we do business and in the way we show up for one
+                    another. She hopes each story does more than catch
+                    someone&apos;s eye: that it helps them feel seen, brings them
+                    closer to a cause, or reminds them their small act of care
+                    matters. If a story inspires someone to show up for another
+                    person, Kaylin believes that kindness can keep traveling
+                    long after the post is gone.
+                  </p>
                 </BioToggle>
               </article>
             </AnimatedSection>
