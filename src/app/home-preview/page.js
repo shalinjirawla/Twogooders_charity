@@ -1,8 +1,6 @@
-import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import homeHeroDesktop from "./assets/home-hero-desktop.webp";
-import homeWordmark from "./assets/home-wordmark.webp";
 import giftGivingImage from "./assets/gift-giving.webp";
 import communityImage from "./assets/community.webp";
 import fundraisingImage from "./assets/fundraising.webp";
@@ -48,12 +46,6 @@ const components = [
 
 const pad = (n) => String(n).padStart(2, "0");
 
-// Words of the headline, each rising into place in turn; `accent` words are the gold italic
-const headline = [
-  ..."Every purchase does at least".split(" ").map(word => ({ word })),
-  ..."two good things".split(" ").map(word => ({ word, accent: true })),
-];
-
 // Phrases already used on the site, for the moving ribbon under the hero
 const ribbon = ["One Gooder", "Two Gooder", "Gifts That Give Back", "Shop with Purpose"];
 
@@ -64,50 +56,30 @@ export default function HomePage() {
       {/* HERO — server-rendered; the photo is the LCP element and loads with priority */}
       <section className={"hp-hero"} aria-labelledby="hero-heading" data-glow>
         <div className={"hp-heroCopy"}>
-          <Image
-            src={homeWordmark}
-            alt="Two Gooders - The gift shop for do gooders"
-            className={"hp-wordmark"}
-            sizes="(max-width: 900px) 220px, 280px"
-            priority
-          />
+          <p className={"hp-heroEyebrow"}>The Gift Shop for Do-Gooders</p>
           <h1 id="hero-heading" className={"hp-heroTitle"}>
-            {headline.map(({ word, accent }, i) => (
-              <React.Fragment key={i}>
-                <span className={"hp-word"}>
-                  <span className={accent ? "hp-wordAccent" : undefined} style={{ "--i": i }}>{word}</span>
-                </span>
-                {i < headline.length - 1 ? " " : null}
-              </React.Fragment>
-            ))}
+            Every gift makes<br />a ripple
           </h1>
           <p className={"hp-heroLead"}>
-            Join us in doing some good! Shop for unique gifts where 50% or more of the profit
-            goes directly to the charity of your choice.
+            Thoughtful gifts where every purchase supports multiple charitable
+            causes, so your shopping does good in local and global communities.
           </p>
           <div className={"hp-heroActions"}>
-            <Link href="https://twogooders.com/shop" className={"hp-btnPrimary"} data-magnetic>Shop for Gifts</Link>
-            <Link href="https://twogooders.com/fundraising-program" className={"hp-btnOutline"} data-magnetic>Fundraising Program</Link>
+            <Link href="https://twogooders.com/shop" className={"hp-btnPrimary"} data-magnetic>Shop the gift shop</Link>
+            <Link href="/about#mission" className={"hp-btnOutline"} data-magnetic>Our mission</Link>
           </div>
-          <Link href="https://twogooders.com/suppliers-and-artisans" className={"hp-textLink"}>
-            Become a Supplier <span aria-hidden="true">→</span>
-          </Link>
         </div>
 
-        <div className={"hp-heroStage"} data-tilt>
+        <div className={"hp-heroStage"}>
           <div className={"hp-heroMedia"}>
             <Image
               src={homeHeroDesktop}
               alt="A gift wrapped in kraft paper and twine beside a vase of flowers"
               fill
-              priority
+              preload
               sizes="(max-width: 900px) 100vw, 50vw"
               className={"hp-heroImage"}
             />
-          </div>
-          <div className={"hp-heroBadge"} aria-hidden="true">
-            <span className={"hp-heroBadgeDot"} />
-            Gifts That Give Back
           </div>
         </div>
       </section>
@@ -145,7 +117,7 @@ export default function HomePage() {
       </AnimatedSection>
 
       {/* PURPOSE — editorial pair */}
-      <section className={"hp-section"} aria-label="Our purpose">
+      <section id="mission" className={"hp-section"} aria-label="Our purpose">
         <div className={"hp-storyGrid"}>
           <AnimatedSection delay={0.1} className={"hp-storyReveal"}>
            <article className={"hp-storyCard"} data-spotlight>

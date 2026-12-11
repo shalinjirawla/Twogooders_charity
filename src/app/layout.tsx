@@ -15,7 +15,12 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "TG_tamer",
+  title: {
+    default: "Two Gooders — Gifts that give back",
+    template: "%s | Two Gooders",
+  },
+  description:
+    "Shop thoughtful gifts that support charities and communities around the world.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

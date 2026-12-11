@@ -33,20 +33,15 @@ export default function About() {
       {/* HERO */}
       <section className={`${"pm-hero"} ${"ab-storyHero"}`} aria-labelledby="about-heading" data-glow>
         <div className={"ab-storyHeroCopy"}>
-          <p className={"pm-eyebrow"}>About Two Gooders</p>
+          <p className={`${"pm-eyebrow"} ${"ab-storyEyebrow"}`}>About us · Our story</p>
           <h1 id="about-heading" className={`${"pm-heroTitle"} ${"ab-storyTitle"}`}>
-            <span className={"pm-word"}><span style={{ "--i": 0 }}>Our</span></span>{" "}
-            <span className={"pm-word"}><span className={"pm-wordAccent"} style={{ "--i": 1 }}>Story</span></span>
+            A gift shop built to do<br />more good
           </h1>
           <p className={`${"pm-heroLead"} ${"ab-storyLead"}`}>
             Two Gooders was born from a desire to see a gift shop, paired with a
             multifaceted approach to fundraising, that vastly expands the amount
             of good being done in our local and global communities.
           </p>
-          <div className={`${"pm-heroActions"} ${"ab-storyActions"}`}>
-            <Link href="https://twogooders.com/shop" className={"pm-btnPrimary"} data-magnetic>Shop for Gifts</Link>
-            <a href="#team" className={"pm-btnOutline"} data-magnetic>Meet the Team</a>
-          </div>
         </div>
       </section>
 
@@ -65,8 +60,41 @@ export default function About() {
         </div>
       </div>
 
+      {/* HOW IT STARTED */}
+      <section className={"ab-origin"} aria-labelledby="origin-heading">
+        <div className={"ab-originInner"}>
+          <div className={"ab-originMedia"}>
+            <Image
+              src="/images/about/Amy%20Myton.webp"
+              fill
+              sizes="(max-width: 900px) 100vw, 46vw"
+              alt="Amy Myton, founder of Two Gooders"
+              className={"ab-originImage"}
+            />
+          </div>
+          <div className={"ab-originCopy"}>
+            <p className={"pm-eyebrow"}>A little good goes a long way</p>
+            <h2 id="origin-heading" className={"ab-originTitle"}>How it started</h2>
+            <p className={"ab-originText"}>
+              After personally experiencing the challenges fundraisers face,
+              founder Amy Myton saw a chance to make giving easier. She imagined
+              a gift shop that could help shoppers find thoughtful gifts while
+              helping charities raise more for the work they do.
+            </p>
+            <p className={"ab-originText"}>
+              That idea became Two Gooders: a community of shoppers, suppliers,
+              artisans and charities turning everyday purchases into a force for
+              good.
+            </p>
+            <Link href="#team" className={"pm-textLink"}>
+              Meet the people behind it <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* MISSION & CULTURE */}
-      <section className={"pm-section"} aria-label="Our mission and culture">
+      <section id="mission" className={"pm-section"} aria-label="Our mission and culture">
         <div className={"pm-featureList"}>
           <AnimatedSection delay={0.1}>
             <article className={"pm-feature"}>

@@ -1,13 +1,16 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import homeWordmark from "../home-preview/assets/home-wordmark.webp";
 
 const links = [
-  { href: "/home-preview", label: "Home" },
-  { href: "/about", label: "About Us" },
-  { href: "/fundraising-program", label: "Fundraising Program" },
+  { href: "https://twogooders.com/shop", label: "Shop" },
+  { href: "https://twogooders.com/charities", label: "Our community" },
+  { href: "/fundraising-program", label: "Partner with us" },
+  { href: "/about", label: "About us" },
 ];
 
 // Fixed top bar shared by the preview pages; the pages clear it via --header-offset
@@ -18,10 +21,13 @@ export default function PreviewHeader() {
   return (
     <header className="pv-header">
       <div className="pv-headerInner">
-        <Link href="/home-preview" className="pv-brand" onClick={() => setOpen(false)}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/icon.svg" alt="" width={36} height={36} className="pv-brandMark" />
-          <span className="pv-brandName">Two Gooders</span>
+        <Link href="/" className="pv-brand" onClick={() => setOpen(false)}>
+          <Image
+            src={homeWordmark}
+            alt="Two Gooders — the gift shop for do-gooders"
+            className="pv-brandMark"
+            sizes="150px"
+          />
         </Link>
 
         <button
@@ -39,13 +45,15 @@ export default function PreviewHeader() {
 
         <nav id="pv-nav" className={`pv-nav${open ? " pv-navOpen" : ""}`} aria-label="Main">
           {links.map(({ href, label }) => {
-            const active = pathname === href;
+            const active = !href.startsWith("http") && pathname === href;
             return (
               <Link
                 key={href}
                 href={href}
                 className={`pv-link${active ? " pv-linkActive" : ""}`}
                 aria-current={active ? "page" : undefined}
+                target={href.startsWith("http") ? "_blank" : undefined}
+                rel={href.startsWith("http") ? "noreferrer" : undefined}
                 onClick={() => setOpen(false)}
               >
                 {label}
@@ -53,6 +61,21 @@ export default function PreviewHeader() {
             );
           })}
         </nav>
+        <a
+          className="pv-cartLink"
+          href="https://twogooders.com/shop"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Open the Two Gooders shop"
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M5 8h14l1 13H4L5 8Z" />
+            <path d="M9 8a3 3 0 0 1 6 0" />
+          </svg>
+        </a>
+        <a className="pv-shopButton" href="https://twogooders.com/shop" target="_blank" rel="noreferrer">
+          Shop
+        </a>
       </div>
     </header>
   );
